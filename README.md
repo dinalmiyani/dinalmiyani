@@ -27,7 +27,7 @@ Azure App Insights · Azure Key Vault · Sentry
 - 🦷 **DentalVoiceAssist** — Cross-platform desktop app with voice interaction (React + Electron)
 - 🧩 **Voice Chrome Extension** — Overlay voice features on any web app without touching the backend (TypeScript)
 - 🛒 **CommerceHub Admin Portal** — Multi-vendor e-commerce platform (React + Next.js + GraphQL)
-- 🔐 **InsurTech Platform** — Third-party integrations, Azure Key Vault secrets management, complex bug resolution (Next.js + NestJS)
+- 🔐 **Insurance Platform** — Third-party integrations, Azure Key Vault secrets management, complex bug resolution (Next.js + NestJS)
 - 🤖 **AI Changelog Tool** — Connect GitHub → auto-generate release notes from PRs → publish + notify subscribers via email
 
 ---
